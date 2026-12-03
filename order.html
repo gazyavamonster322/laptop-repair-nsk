@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Оставьте заявку на ремонт ноутбука в сервисном центре FIXNOTE.">
+  <title>Заявка на ремонт ноутбука — FIXNOTE</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Analytics: замените G-XXXXXXXXXX на свой идентификатор -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+  <!-- Яндекс Метрика: вставьте сюда код своего счётчика -->
+</head>
+<body><header><div class="container nav">
+<a class="brand" href="index.html">FIX<span>NOTE</span></a>
+<nav>
+<a href="index.html">Главная</a>
+<a href="services.html">Услуги</a>
+<a href="prices.html">Цены</a>
+<a href="order.html">Оставить заявку</a>
+</nav></div></header><main>
+<section class="page-hero"><div class="container"><h1>Заявка на ремонт</h1><p>Расскажите, что случилось с ноутбуком</p></div></section>
+<section class="section"><div class="container">
+<form class="form-wrap" action="mailto:info@fixnote.example" method="post" enctype="text/plain">
+<h2 style="margin-top:0;color:var(--navy)">Форма заявки</h2>
+<label for="name">Ваше имя</label><input id="name" name="Имя" type="text" placeholder="Например, Алексей" required>
+<label for="phone">Номер телефона</label><input id="phone" name="Телефон" type="tel" placeholder="+7 (___) ___-__-__" required>
+<label for="device">Модель ноутбука</label><input id="device" name="Модель ноутбука" type="text" placeholder="Например, ASUS VivoBook">
+<label for="problem">Что произошло?</label><textarea id="problem" name="Описание проблемы" placeholder="Опишите неисправность"></textarea>
+<label><input type="checkbox" required style="width:auto;margin-right:8px">Согласен(на) на обработку указанных данных для связи по заявке</label>
+<button class="btn" type="submit">Отправить заявку</button>
+<p class="form-note">Учебная форма: отправка открывает почтовое приложение. Для реального приёма заявок подключите серверную обработку формы.</p>
+</form>
+</div></section></main><footer><div class="container footer-row">
+<div><strong>FIXNOTE — ремонт ноутбуков</strong><div class="small">Новосибирск · Учебный сайт</div></div>
+<div class="footer-links"><a href="services.html">Услуги</a><a href="prices.html">Цены</a><a href="order.html">Заявка</a></div>
+<div><a href="tel:+73832000000">+7 (383) 200-00-00</a><br><a href="mailto:info@fixnote.example">info@fixnote.example</a></div>
+</div></footer></body></html>
