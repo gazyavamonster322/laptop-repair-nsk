@@ -1,7 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://YOUR-LOGIN.github.io/laptop-repair-nsk/</loc></url>
-  <url><loc>https://YOUR-LOGIN.github.io/laptop-repair-nsk/services.html</loc></url>
-  <url><loc>https://YOUR-LOGIN.github.io/laptop-repair-nsk/prices.html</loc></url>
-  <url><loc>https://YOUR-LOGIN.github.io/laptop-repair-nsk/order.html</loc></url>
+
+    <url>
+        <loc>https://gazyavamonster322.github.io/laptop-repair-nsk/</loc>
+    </url>
+
+    <url>
+        <loc>https://gazyavamonster322.github.io/laptop-repair-nsk/services.html</loc>
+    </url>
+
+    <url>
+        <loc>https://gazyavamonster322.github.io/laptop-repair-nsk/prices.html</loc>
+    </url>
+
+    <url>
+        <loc>https://gazyavamonster322.github.io/laptop-repair-nsk/contacts.html</loc>
+    </url>
+
 </urlset>
